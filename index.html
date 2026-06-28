@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Urban Edge</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#0d0d0d;
+    color:white;
+}
+
+nav{
+    background:black;
+    padding:15px 40px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:sticky;
+    top:0;
+}
+
+.logo{
+    color:gold;
+    font-size:32px;
+    font-weight:bold;
+    letter-spacing:3px;
+}
+
+.search{
+    padding:10px;
+    width:250px;
+    border:none;
+    border-radius:25px;
+}
+
+.hero{
+    text-align:center;
+    padding:100px 20px;
+    background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+    url('https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=1400&q=80');
+    background-size:cover;
+    background-position:center;
+}
+
+.hero h1{
+    font-size:60px;
+    color:gold;
+}
+
+.hero p{
+    margin-top:15px;
+    font-size:22px;
+}
+
+.products{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:30px;
+    padding:50px;
+}
+
+.card{
+    width:300px;
+    background:#1b1b1b;
+    border-radius:15px;
+    overflow:hidden;
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 25px rgba(255,215,0,.5);
+}
+
+.card img{
+    width:100%;
+    height:300px;
+    object-fit:cover;
+    transition:0.5s;
+}
+
+.card:hover img{
+    transform:scale(1.08);
+}
+
+.content{
+    padding:20px;
+    text-align:center;
+}
+
+.price{
+    color:gold;
+    font-size:24px;
+    margin:10px 0;
+}
+
+button{
+    background:gold;
+    color:black;
+    border:none;
+    padding:12px 20px;
+    cursor:pointer;
+    font-weight:bold;
+    border-radius:5px;
+}
+
+button:hover{
+    background:white;
+}
+
+footer{
+    background:black;
+    text-align:center;
+    padding:25px;
+}
+</style>
+
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">URBAN EDGE</div>
+    <input type="text" class="search" placeholder="Search Products">
+</nav>
+
+<section class="hero">
+    <h1>Wear Your Edge</h1>
+    <p>Premium Chains • Rings • Watches • Streetwear</p>
+</section>
+
+<section class="products">
+
+```
+<div class="card">
+    <img src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=600&q=80">
+    <div class="content">
+        <h3>Luxury Chain</h3>
+        <p class="price">₹1,999</p>
+        <button>Add To Cart</button>
+    </div>
+</div>
+
+<div class="card">
+    <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=600&q=80">
+    <div class="content">
+        <h3>Premium Ring</h3>
+        <p class="price">₹999</p>
+        <button>Add To Cart</button>
+    </div>
+</div>
+
+<div class="card">
+    <img src="https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=600&q=80">
+    <div class="content">
+        <h3>Luxury Watch</h3>
+        <p class="price">₹4,999</p>
+        <button>Add To Cart</button>
+    </div>
+</div>
+```
+
+</section>
+
+<footer>
+    <h2>URBAN EDGE</h2>
+    <h3>Dhanush</h3>
+    <p>Luxury Fashion Accessories</p>
+</footer>
+
+</body>
+</html>
